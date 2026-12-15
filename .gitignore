@@ -1,0 +1,11 @@
+# build artifacts, local research experiments and logs
+*.dll
+*.lib
+*.pdb
+*.exe
+*.log
+*.txt
+research/
+__pycache__/
+*.pyc
+.venv/
